@@ -1,0 +1,7 @@
+CLA's
+
+To compile the program:
+g++ src/rockPaperScissors.cpp -o build/executableRPS
+
+To run the executable:
+./build/executableRPS
